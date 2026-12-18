@@ -51,6 +51,7 @@
 <div class="kicker">02 · Teknik</div><h2>Från kärnenergi till el</h2>
 <p>I en kärnreaktor frigörs värme när atomkärnor klyvs. Värmen överförs till ett kylmedel och används därefter för att producera ånga som kan driva en turbin och en generator. SEALER bygger på en snabb reaktor där flytande bly transporterar värmen. I vanliga svenska lättvattenreaktorer används vatten som kylmedel och moderator.</p>
 <p>En snabb reaktor använder neutroner med högre energi än en termisk reaktor. Bly bromsar neutronerna relativt lite. Gen IV betecknar en familj av reaktorkoncept som utvecklas med mål kring bland annat resurshushållning, säkerhet och ekonomi. Beteckningen säger inte att alla målen redan är uppnådda.<sup><a href="#k3">[3]</a></sup></p>
+<p>I den äldre SEALER-55-konstruktionen som beskrevs i IAEA:s katalog 2024 angavs <strong>140 MW värmeeffekt och 55 MW eleffekt</strong>. Blyet skulle gå från cirka 420 till 550 °C genom härden. Åtta ånggeneratorer skulle föra över värmen till en separat vatten- och ångkrets, med ånga upp till 530 °C vid 165 bar. Det är konstruktionsvärden för ett tidigare koncept med urannitrid, inte fastställda driftdata för den nu planerade versionen med urandioxid.<sup><a href="#k3">[3]</a></sup> <sup><a href="#k1">[1]</a></sup></p>
 <figure class="diagram">
 <svg v-show="!diagramRendered" viewBox="0 0 760 285" role="img" aria-labelledby="flow-title">
 <title id="flow-title">Princip för värmeöverföring från reaktor via bly och ånga till turbin och generator</title>
@@ -109,6 +110,7 @@
 <figcaption>Princip för ett oxidbildande stål. Bilden visar materialidén och är inte en mikroskopbild eller en ritning av en viss komponent.</figcaption>
 </figure>
 <p>Blykallas materialkoncept bygger på aluminiumhaltiga stål som kan bilda ett skyddande oxidskikt. Förmågan att bilda och behålla skiktet behöver verifieras i relevant miljö. Svetsar, pumpar och ytor måste också kvalificeras. Syrehalten i blyet behöver kontrolleras för att begränsa korrosion och oönskade avlagringar.<sup><a href="#k1">[1]</a></sup> <sup><a href="#k4">[4]</a></sup></p>
+<p>Som exempel på materialprov visar Blykalla mikroskopbilder av sin legering efter <strong>två år i bly vid 550 °C</strong> och efter <strong>tio veckor vid 800 °C</strong>. Försöken visar att ett skyddande oxidskikt kan bildas, men motsvarar inte årtionden av drift med alla belastningar i en kärnreaktor.<sup><a href="#k26">[26]</a></sup></p>
 <p>Äldre uppgifter behöver läsas i sitt sammanhang. I IAEA:s katalog från 2024 beskrev Blykalla ett koncept med urannitrid och 25 fullastår utan bränslebyte. På sin nuvarande tekniksida anger bolaget urandioxid som bränsle. Bränslets användningstid och anläggningens totala livslängd är olika frågor.<sup><a href="#k3">[3]</a></sup> <sup><a href="#k1">[1]</a></sup></p>
 <p>Bly är giftigt och tungt. Det behöver hanteras i slutna system och kan stelna vid avkylning. Inspektion, underhåll och utbyte av komponenter är därför viktiga frågor under hela livslängden.</p>
 </section>
@@ -144,6 +146,7 @@
 <figcaption>Illustrationen visar två principiella placeringar. Den beskriver inte Blykallas slutliga byggnadsutformning.</figcaption>
 </figure>
 <p>Underjordisk placering kan ge skydd mot vissa yttre påfrestningar och minska anläggningens synlighet. Bergkvalitet, grundvatten, översvämning, ventilation, tillträde, räddningsvägar och byggkostnader kan samtidigt bli avgörande. Turbinhall och andra delar behöver också få plats. En placering under mark ersätter inga krav på säkerhetsanalys eller beredskap.</p>
+<p>I planunderlaget för Norrsundet anges att reaktorerna och vissa tillhörande komponenter planeras ligga <strong>cirka 15 meter under markytan</strong>. Det är ett platsbundet förslag, inte ett generellt mått för alla framtida SEALER-anläggningar.<sup><a href="#k25">[25]</a></sup></p>
 </section>
 <section id="projekt">
 <div class="kicker">06 · Projekt</div><h2>Var finns satsningarna?</h2>
@@ -204,7 +207,7 @@
 <section id="skane">
 <div class="kicker">09 · Skåne</div><h2>Vad betyder detta för södra Sverige?</h2>
 <p>Skåne ligger i elområde SE4, där tillgången på lokal planerbar elproduktion är begränsad. Överföring från andra elområden, import och efterfrågan påverkar priserna. Ny produktion i söder kan bidra till lokal effektförsörjning, beroende på placering och nätkapacitet.</p>
-<p>Svalövs kommun har sedan 2025 undersökt förutsättningarna för småskalig kärnteknik och ingått en avsiktsförklaring med Blykalla. Arbetet omfattar lokalisering, processer och dialog. Det är en utredning, och någon beslutad reaktorpark framgår inte av kommunens underlag.<sup><a href="#k16">[16]</a></sup></p>
+<p>Svalövs kommun har sedan 2025 undersökt förutsättningarna för småskalig kärnteknik och ingått en avsiktsförklaring med Blykalla om förstudier för <strong>minst två modulära reaktorer</strong>. Arbetet omfattar lokalisering, processer och dialog. Det är en utredning, och någon beslutad reaktorpark framgår inte av kommunens underlag.<sup><a href="#k16">[16]</a></sup></p>
 <p>Hörby och Blykalla hade också en avsiktsförklaring. Kommunen uppger att bolaget i maj 2026 meddelade att reaktorer där inte längre är aktuella. Möjligheten till en fabrik undersöks i stället. En fabrik och en reaktoranläggning är olika etableringar.<sup><a href="#k17">[17]</a></sup></p>
 <div class="table-wrap"><table><caption>Skånska kopplingar att följa</caption><thead><tr><th>Ort</th><th>Koppling</th><th>Vad den säger</th></tr></thead><tbody>
 <tr><td>Lund</td><td>Alfa Lavals forskning och innovation</td><td>Industriell kompetens inom värmeöverföring.</td></tr>
@@ -213,6 +216,7 @@
 <tr><td>Hörby</td><td>Tidigare avsiktsförklaring</td><td>Reaktorplanerna har lagts åt sidan. Fabriksmöjlighet undersöks.</td></tr>
 </tbody></table></div>
 <p>För Helsingborg finns ett regionalt intresse av elpris, nätkapacitet, industrijobb och kompetensförsörjning. Det finns i de granskade källorna inget beslutat Blykalla-projekt för en reaktor i Helsingborg. En lokal etablering skulle behöva en egen prövning.</p>
+<p>Som jämförelse hade Barsebäcks två nedlagda reaktorer en sammanlagd elektrisk nettoeffekt på 1 200 MW. <strong>22 SEALER à 55 MW ger 1 210 MW installerad effekt</strong>. Det är bara en effektjämförelse, inte ett förslag om 22 reaktorer i Skåne eller ett mått på lika stor årsproduktion.<sup><a href="#k27">[27]</a></sup></p>
 </section>
 <section id="elsystem">
 <div class="kicker">10 · Elsystemet</div><h2>Ersätter kärnkraften vindkraften?</h2>
@@ -243,6 +247,7 @@
 <p>Årsenergi och effekt under en kall, vindsvag kväll är olika mått. Jämförelsen säger inget om lämpliga lokaliseringar, nätkostnader eller hur stora reserver som behövs. Ett elsystem måste analyseras timme för timme över flera väderår.</p>
 <h3>Kan natriumjonbatterier ta över?</h3>
 <p>CATL meddelade i december 2026 att bolaget inlett serieproduktion av natriumjonbaserade energilagringssystem. De första systemen skickades till ett kinesiskt pilotprojekt på 100 MW och 400 MWh som kombinerar natriumjon- och litiumjärnfosfatbatterier. Uppgifterna om livslängd kommer från tillverkaren.<sup><a href="#k19">[19]</a></sup></p>
+<p>CATL uppger upp till <strong>15 000 laddningscykler för cellerna</strong> och motsvarande <strong>20 års livslängd för systemet</strong> vid en cykel per dag. Det är tillverkarens uppgifter, inte resultat från 20 års drift i den nya anläggningen.<sup><a href="#k19">[19]</a></sup></p>
 <p>Batterier kan flytta el mellan timmar och ge snabba stödtjänster till nätet. De behöver laddas från annan produktion. Lagring under flera vindsvaga dygn kräver betydligt större energikapacitet än lagring under några timmar.</p>
 <div class="table-wrap"><table><caption>Effekt och energi i ett förenklat lagringsexempel</caption><thead><tr><th>Scenario</th><th>Energi som behövs</th><th>Kommentar</th></tr></thead><tbody>
 <tr><td>100 MW under 4 timmar</td><td>400 MWh</td><td>Så länge räcker 400 MWh idealiskt vid 100 MW.</td></tr>
@@ -292,7 +297,7 @@
 <li id="k13"><a href="https://conferences.iaea.org/event/506/contributions/43595/attachments/24515/43309/LFR_Tarantino_2026_1.pdf#page=45">IAEA-konferens – Blykallas presentation av industripartner, sida 45</a> · <a href="https://www.alfalaval.com/globalassets/documents/products/heat-transfer/tubular-heat-exchangers/shell-and-coil-heat-exchangers/press-release_once-through-steam-generators_al.pdf">Alfa Laval – ånggenerator för smältsaltlager</a></li>
 <li id="k14"><a href="https://www.regeringen.se/pressmeddelanden/2024/01/sverige-och-frankrike-starker-samarbetet-inom-forskning-om-karnkraftsteknik/">Regeringen – svensk-franskt forskningssamarbete i Lund</a></li>
 <li id="k15"><a href="https://www.alfalaval.com/media/news/2025/alfa-laval-breaks-ground-on-new-innovation-centre-in-lund/">Alfa Laval – Gunnesbo Innovation Centre</a></li>
-<li id="k16"><a href="https://www.svalov.se/kommun--politik/karnteknik-i-svalovs-kommun">Svalövs kommun – framtida kärnteknik</a> · <a href="https://www.svalov.se/download/18.78ea8f50199b57f9bc771d60/1759828512737/KF%20250929%20med%20bilagor.signerad.pub.pdf#page=5">Fullmäktigeprotokoll 29 september 2025</a></li>
+<li id="k16"><a href="https://www.svalov.se/kommun--politik/karnteknik-i-svalovs-kommun">Svalövs kommun – framtida kärnteknik</a> · <a href="https://www.svalov.se/nyheter/2025/2025-10-07-nu-ar-utredningen-om-smaskalig-karnteknik-klar">Avsiktsförklaringen om minst två reaktorer</a> · <a href="https://www.svalov.se/download/18.78ea8f50199b57f9bc771d60/1759828512737/KF%20250929%20med%20bilagor.signerad.pub.pdf#page=5">Fullmäktigeprotokoll 29 september 2025</a></li>
 <li id="k17"><a href="https://www.horby.se/aktuella-projekt-i-horby/smaskalig-karnteknik-i-horby-avsiktsforklaring-med-blykalla/">Hörby kommun – förändrad inriktning</a></li>
 <li id="k18"><a href="https://www.energimyndigheten.se/nyhetsarkiv/2026/slutgiltig-statistik-for-el-och-fjarrvarme-2025/">Energimyndigheten – slutlig elstatistik 2025</a></li>
 <li id="k19"><a href="https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/">CnEVPost – CATL:s natriumjonbaserade energilagring, 10 december 2026</a></li>
@@ -301,7 +306,9 @@
 <li id="k22"><a href="https://nucleus.iaea.org/sites/committees/Set%20of%20valid%20safety%20standards%20202409/Safety%20Reports%20Series/PUB2027_Web.pdf#page=75">IAEA – förutsättningar för ödrift och dödnätsstart i nya reaktorer</a></li>
 <li id="k23"><a href="https://www.stralsakerhetsmyndigheten.se/om-stralning/stralsakerhetsmyndighetens-podd-stralsakert/stralsakert-i-text/poddavsnitt-16-sa-fungerar-oberoende-hardkylning---stor-sakerhetshojning-av-svensk-karnkraft/">Strålsäkerhetsmyndigheten – snabbstopp, restvärme och oberoende härdkylning</a></li>
 <li id="k24"><a href="https://conferences.iaea.org/event/460/contributions/39527/attachments/22128/38056/SA-SIMMER-Gianfelici.pdf#page=9">IAEA-konferens – risker vid förlorat kylflöde i blykylda reaktorer</a></li>
-<li id="k25"><a href="https://www.lansstyrelsen.se/download/18.245cf1e91a1630e7e7d764/1792671481724/Milj%C3%B6konsekvensbeskrivning%20anl%C3%A4ggningsplan%2020261020_tillg%C3%A4nglighetsanpassad%20%28003%29.pdf#page=17">Miljökonsekvensbeskrivning för Norrsundet, 2026 – beräknad livslängd</a></li>
+<li id="k25"><a href="https://www.lansstyrelsen.se/download/18.245cf1e91a1630e7e7d764/1792671481724/Milj%C3%B6konsekvensbeskrivning%20anl%C3%A4ggningsplan%2020261020_tillg%C3%A4nglighetsanpassad%20%28003%29.pdf">Miljökonsekvensbeskrivning för Norrsundet, 2026 – livslängd och planerat djup</a></li>
+<li id="k26"><a href="https://prod2.gen-4.org/sites/default/files/2024-11/Status%20of%20Blykalla%27s%20commercial%20LFR%20development%20in%20Sweden.pdf#page=13">Blykalla – presentation av materialförsök vid Generation IV International Forum</a></li>
+<li id="k27"><a href="https://www.stralsakerhetsmyndigheten.se/omraden/karnkraft/avveckling-av-karntekniska-anlaggningar-i-sverige/anlaggningar-under-avveckling/">Strålsäkerhetsmyndigheten – Barsebäcks två reaktorer och nettoeffekt</a></li>
 </ol>
 </section>
 <footer class="foot">Blykalla – svensk fjärde generationens kärnkraft · Faktaläge 18 december 2026 · Illustrationerna är egna principbilder.</footer>
