@@ -11,6 +11,7 @@
           <NuxtLink to="/engagemang">Engagemang</NuxtLink>
           <NuxtLink to="/analys/val-2026">Valanalys</NuxtLink>
           <NuxtLink to="/blogg" :class="{ 'router-link-active': isBlogRoute }">Blogg</NuxtLink>
+          <a href="/blykalla.html">Blykalla</a>
         </nav>
       </div>
     </header>
