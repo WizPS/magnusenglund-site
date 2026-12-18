@@ -115,6 +115,9 @@
 <section id="sakerhet">
 <div class="kicker">04 · Säkerhet</div><h2>Passiva egenskaper ger nya möjligheter</h2>
 <p>Efter ett stopp fortsätter sönderfall av fissionsprodukter att avge värme. Den måste ledas bort. Blykalla beskriver en lösning där naturlig cirkulation kan bidra till att föra bort restvärme även när pumpar saknar el. Varm vätska har lägre densitet än kallare vätska, vilket kan driva ett flöde.</p>
+<h3>Stannar reaktorn själv om kylningen faller bort?</h3>
+<p>Två säkerhetsfunktioner måste skiljas åt: att stoppa kärnklyvningen och att kyla bränslet efter stoppet. Även dagens svenska lättvattenreaktorer kan snabbstoppas vid ett fel och har nödkylning, inklusive oberoende härdkylning. En härdsmälta är alltså inte den automatiska följden av att den ordinarie kylningen slutar fungera. Risken uppstår om restvärmen inte kan föras bort och härden till slut friläggs från vatten trots säkerhetssystemen.<sup><a href="#k23">[23]</a></sup></p>
+<p>Blykallas SEALER är utformad för att restvärme ska kunna föras bort passivt: flytande bly kan cirkulera naturligt utan pumpar och yttre el, och blyets höga kokpunkt gör att kylmedlet inte lätt kokar bort. Det är en viktig möjlig säkerhetsfördel. Den offentliga beskrivningen räcker däremot inte för att säga att den aktuella reaktorn automatiskt stannar och förblir skadefri vid varje slags kylfel. Även en blykyld reaktor behöver fungerande avstängning och en väg för värmen ut ur anläggningen; dessa förlopp måste visas i säkerhetsprövningen.<sup><a href="#k1">[1]</a></sup> <sup><a href="#k24">[24]</a></sup></p>
 <p>Det finns flera säkerhetslager, ofta kallade djupförsvar. De ska förebygga fel, upptäcka avvikelser och begränsa konsekvenser om något ändå inträffar. Ett passivt system behöver också dimensioneras, provas och granskas. Påståenden om säkerhet utan operatörsingripande måste knytas till specificerade händelser och tidsperioder.</p>
 <div class="table-wrap"><table><caption>Egenskaper och frågor som måste besvaras</caption><thead><tr><th>Egenskap</th><th>Möjlig fördel</th><th>Vad återstår att visa?</th></tr></thead><tbody>
 <tr><td>Lågt tryck på blyets yta</td><td>Mindre tryckdriven belastning</td><td>Behållare, tätningar och laster måste verifieras.</td></tr>
@@ -296,6 +299,8 @@
 <li id="k20"><a href="https://www.energimyndigheten.se/energisystem-och-analys/samhallsbyggnad-och-energiplanering/vagledning-for-kommunal-energiplanering/energisystemet-ur-ett-planeringsperspektiv/trygg-och-tillracklig-energiforsorjning/">Energimyndigheten – trygg och tillräcklig energiförsörjning</a></li>
 <li id="k21"><a href="https://www.svk.se/sakerhet-och-beredskap/elberedskap/om-odrift/">Svenska kraftnät – om lokal och regional ödrift</a></li>
 <li id="k22"><a href="https://nucleus.iaea.org/sites/committees/Set%20of%20valid%20safety%20standards%20202409/Safety%20Reports%20Series/PUB2027_Web.pdf#page=75">IAEA – förutsättningar för ödrift och dödnätsstart i nya reaktorer</a></li>
+<li id="k23"><a href="https://www.stralsakerhetsmyndigheten.se/om-stralning/stralsakerhetsmyndighetens-podd-stralsakert/stralsakert-i-text/poddavsnitt-16-sa-fungerar-oberoende-hardkylning---stor-sakerhetshojning-av-svensk-karnkraft/">Strålsäkerhetsmyndigheten – snabbstopp, restvärme och oberoende härdkylning</a></li>
+<li id="k24"><a href="https://conferences.iaea.org/event/460/contributions/39527/attachments/22128/38056/SA-SIMMER-Gianfelici.pdf#page=9">IAEA-konferens – risker vid förlorat kylflöde i blykylda reaktorer</a></li>
 </ol>
 </section>
 <footer class="foot">Blykalla – svensk fjärde generationens kärnkraft · Faktaläge 18 december 2026 · Illustrationerna är egna principbilder.</footer>
