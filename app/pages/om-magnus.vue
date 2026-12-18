@@ -10,6 +10,16 @@
       </p>
     </header>
 
+    <figure class="portrait">
+      <img
+        src="/om-magnus.png"
+        alt="Magnus Englund på en stadsgata"
+        width="1200"
+        height="914"
+        decoding="async"
+      >
+    </figure>
+
     <div class="content-prose">
       <h2>Olika världar, samma drivkraft</h2>
       <p>
@@ -87,7 +97,13 @@ useSeoMeta({
   ogDescription: 'Om bakgrunden, drivkrafterna och engagemanget bakom Magnus Englund.',
   ogType: 'website',
   ogUrl: siteUrl + '/om-magnus',
-  ogSiteName: 'Magnus Englund'
+  ogSiteName: 'Magnus Englund',
+  ogImage: siteUrl + '/om-magnus.png',
+  ogImageAlt: 'Magnus Englund på en stadsgata',
+  ogImageWidth: 1200,
+  ogImageHeight: 914,
+  twitterCard: 'summary_large_image',
+  twitterImage: siteUrl + '/om-magnus.png'
 })
 
 useHead({
@@ -102,6 +118,18 @@ useHead({
 
 .lead {
   font-size: 1.15rem;
+}
+
+.portrait {
+  max-width: 720px;
+  margin: 0 0 2rem;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
 .content-prose {

@@ -12,6 +12,7 @@ export default {
     routes: [
       '/',
       '/blogg',
+      '/blykalla.html',
       '/om-magnus',
       '/pricing',
       '/engagemang',

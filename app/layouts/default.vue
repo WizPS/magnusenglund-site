@@ -11,12 +11,12 @@
           <NuxtLink to="/engagemang">Engagemang</NuxtLink>
           <NuxtLink to="/analys/val-2026">Valanalys</NuxtLink>
           <NuxtLink to="/blogg" :class="{ 'router-link-active': isBlogRoute }">Blogg</NuxtLink>
-          <a href="/blykalla.html">Blykalla</a>
+          <NuxtLink to="/blykalla.html">Blykalla</NuxtLink>
         </nav>
       </div>
     </header>
 
-    <main class="container site-main">
+    <main class="container site-main" :class="{ 'site-main-wide': isBlykallaRoute }">
       <slot />
       <CommentsSection />
     </main>
@@ -32,6 +32,7 @@
 <script setup>
 const route = useRoute()
 const isBlogRoute = computed(() => route.path === '/blogg' || route.path.startsWith('/blogg/'))
+const isBlykallaRoute = computed(() => route.path === '/blykalla.html')
 </script>
 
 <style scoped>
@@ -83,6 +84,11 @@ const isBlogRoute = computed(() => route.path === '/blogg' || route.path.startsW
   flex: 1;
   min-width: 0;
   padding: 2rem 0 3rem;
+}
+
+.site-main-wide {
+  width: min(1380px, 96vw);
+  padding-top: 0;
 }
 
 .site-footer {

@@ -1,43 +1,6 @@
-<!-- blykalla.html -->
-<!doctype html>
-<html lang="sv">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="En fördjupning om Blykallas blykylda fjärde generationens kärnkraft, SEALER, industrisamarbeten och Sveriges elsystem.">
-<title>Blykalla – svensk fjärde generationens kärnkraft</title>
-<link rel="canonical" href="https://magnusenglund.com/blykalla.html">
-<meta property="og:type" content="article">
-<meta property="og:locale" content="sv_SE">
-<meta property="og:site_name" content="Magnus Englund">
-<meta property="og:title" content="Blykalla – svensk fjärde generationens kärnkraft">
-<meta property="og:description" content="En fördjupning om Blykallas blykylda reaktor, säkerheten, industrin bakom tekniken och vad den kan betyda för Sveriges elsystem.">
-<meta property="og:url" content="https://magnusenglund.com/blykalla.html">
-<meta property="og:image" content="https://magnusenglund.com/og/blykalla.png">
-<meta property="og:image:secure_url" content="https://magnusenglund.com/og/blykalla.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1731">
-<meta property="og:image:height" content="909">
-<meta property="og:image:alt" content="Illustration av en liten kärnreaktor placerad delvis under mark">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Blykalla – svensk fjärde generationens kärnkraft">
-<meta name="twitter:description" content="En fördjupning om Blykallas reaktorteknik och dess möjligheter för svensk energi och industri.">
-<meta name="twitter:image" content="https://magnusenglund.com/og/blykalla.png">
-<style>
-:root{color-scheme:light;--ink:#172b38;--muted:#496171;--paper:#f7f6f1;--card:#fff;--line:#d5dedf;--blue:#125d70;--gold:#a75b19;--dark:#102a38;--soft:#e7f2f1;--shadow:0 12px 36px #19313e12}
-.site-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem max(4vw,calc((100vw - 1320px)/2));background:#f3f6f0;border-bottom:1px solid #c7d5c0;font-family:Georgia,serif}.site-nav a{color:#1f6f4a;text-decoration:none}.site-nav a:hover{text-decoration:underline}.site-nav .site-brand{color:#1a2a1a;font-size:1.2rem;font-weight:700;letter-spacing:.02em}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.72 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d27b22;outline-offset:3px}
-.hero{background:var(--dark);color:#f4f8f7;overflow:hidden}.hero-inner{max-width:1380px;margin:auto;padding:clamp(2rem,5vw,5rem) clamp(1.2rem,4vw,4rem);display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:2rem}.eyebrow{font-size:.77rem;letter-spacing:.15em;text-transform:uppercase;font-weight:750;color:#81d1cb}.hero h1{font:700 clamp(2.5rem,5.5vw,5.8rem)/1.04 Georgia,serif;letter-spacing:-.045em;margin:.55rem 0 1.2rem}.hero p{font-size:clamp(1.05rem,1.6vw,1.35rem);color:#d5e4e6;max-width:52ch}.hero .date{font-size:.83rem;color:#adc4cd}.hero svg{display:block;width:100%;height:auto}.shell{max-width:1320px;margin:auto;padding:2.5rem clamp(1rem,3vw,3rem) 5rem;display:grid;grid-template-columns:235px minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem)}aside{align-self:start;position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;font-size:.88rem}aside nav{border-top:3px solid var(--blue);padding:1rem .5rem}aside strong{display:block;margin-bottom:.65rem}aside ol{padding-left:1.35rem;margin:0}aside li{padding:.25rem 0}aside a{text-decoration:none}aside a:hover{text-decoration:underline}
-article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 clamp(1.8rem,3vw,2.8rem)/1.15 Georgia,serif;margin:0 0 1.05rem}h3{font-size:1.25rem;margin:1.6rem 0 .6rem}p{margin:.65rem 0 1rem}section{margin:0 0 3.8rem;scroll-margin-top:1rem}.lead{font-size:1.22rem;line-height:1.6}.kicker{color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.45rem}.panel,.note,figure,.calculator{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.panel,.note,.calculator{padding:1.2rem 1.4rem;margin:1.2rem 0}.note{border-left:5px solid var(--gold);box-shadow:none;background:#fff9ed}.note strong{color:#75400e}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.4rem 0}.metric{background:var(--soft);border:1px solid #c5dedd;border-radius:13px;padding:1rem}.metric b{display:block;font:700 clamp(1.6rem,3vw,2.6rem)/1.1 Georgia,serif;color:var(--blue)}.metric span{display:block;font-size:.84rem;margin-top:.4rem;color:var(--muted)}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1.1rem 0;background:var(--card)}table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5}caption{text-align:left;font-weight:700;padding:.9rem 1rem;background:var(--soft)}th,td{text-align:left;vertical-align:top;padding:.75rem 1rem;border-bottom:1px solid var(--line)}th{background:#edf1f1;font-weight:700}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f8faf9}figure{padding:1rem;margin:1.4rem 0}figure svg{width:100%;height:auto;display:block}figcaption{font-size:.86rem;color:var(--muted);padding:.6rem .25rem .1rem}sup a{font-size:.75rem;text-decoration:none;font-weight:700}ul{padding-left:1.4rem}li{margin:.3rem 0}details{margin:.8rem 0}summary{cursor:pointer;color:var(--blue);font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2f2;padding:1rem;border-radius:8px;font-size:.8rem;line-height:1.5}.diagram{overflow:auto}.controls{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.controls label{display:block;font-weight:650}input[type=range]{width:100%;accent-color:var(--blue)}output{font-variant-numeric:tabular-nums}.result{font-size:1.65rem;font-weight:750;color:var(--blue)}.bar{height:13px;border-radius:8px;background:#dce7e7;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:8px;transition:width .15s}.sources{font-size:.91rem;overflow-wrap:anywhere}.sources li{padding:.2rem 0}.foot{border-top:1px solid var(--line);padding-top:1rem;color:var(--muted);font-size:.85rem}.mermaid-output:empty{display:none}.mermaid-output svg{max-width:100%;height:auto}
-@media(max-width:850px){.hero-inner{grid-template-columns:1fr}.hero svg{max-height:360px}.shell{display:block}aside{position:static;max-height:none;margin-bottom:2rem}aside ol{columns:2;column-gap:2rem}.metrics{grid-template-columns:repeat(3,1fr)}}@media(max-width:520px){body{font-size:16px}.metrics,.controls{grid-template-columns:1fr}.metric{padding:.7rem 1rem}aside ol{columns:1}th,td{padding:.6rem}.hero-inner{gap:.5rem}figure{padding:.5rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{body{background:white;color:black;font-size:11pt}.hero{background:white;color:black}.hero p,.hero .date,.eyebrow{color:black}.hero-inner{padding:0;display:block}.hero svg,aside,.controls,.diagram-source{display:none}.shell{display:block;padding:0}.panel,.note,figure,.calculator{box-shadow:none;break-inside:avoid}section{margin-bottom:1.5rem}a{color:black}.table-wrap{overflow:visible}}
-</style>
-</head>
-<body>
-<nav class="site-nav" aria-label="Webbplats">
-<a class="site-brand" href="/">Magnus Englund</a>
-<a href="/blogg">Blogg</a>
-</nav>
+<!-- blykalla.vue -->
+<template>
+  <div class="blykalla-page">
 <header class="hero">
 <div class="hero-inner">
 <div>
@@ -89,7 +52,7 @@ article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 cl
 <p>I en kärnreaktor frigörs värme när atomkärnor klyvs. Värmen överförs till ett kylmedel och används därefter för att producera ånga som kan driva en turbin och en generator. SEALER bygger på en snabb reaktor där flytande bly transporterar värmen. I vanliga svenska lättvattenreaktorer används vatten som kylmedel och moderator.</p>
 <p>En snabb reaktor använder neutroner med högre energi än en termisk reaktor. Bly bromsar neutronerna relativt lite. Gen IV betecknar en familj av reaktorkoncept som utvecklas med mål kring bland annat resurshushållning, säkerhet och ekonomi. Beteckningen säger inte att alla målen redan är uppnådda.<sup><a href="#k3">[3]</a></sup></p>
 <figure class="diagram">
-<svg id="flow-fallback" viewBox="0 0 760 285" role="img" aria-labelledby="flow-title">
+<svg v-show="!diagramRendered" viewBox="0 0 760 285" role="img" aria-labelledby="flow-title">
 <title id="flow-title">Princip för värmeöverföring från reaktor via bly och ånga till turbin och generator</title>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 0 8Z" fill="#326e7a"/></marker></defs>
 <rect x="12" y="12" width="736" height="260" rx="14" fill="#f3f7f6"/>
@@ -104,10 +67,10 @@ article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 cl
 <g fill="none" stroke="#326e7a" stroke-width="2.5" marker-end="url(#arrow)"><path d="M162 97 H201"/><path d="M333 97 H372"/><path d="M526 97 H565"/><path d="M645 131 V217 H514"/><path d="M388 217 H357 V151 H450 V133"/></g>
 <text x="535" y="253" font-family="system-ui,sans-serif" font-size="12" fill="#496171" text-anchor="middle">Kondenserat vatten återförs</text>
 </svg>
-<div id="mermaid-output" class="mermaid-output" aria-live="polite"></div>
+<div class="mermaid-output" aria-live="polite" v-html="mermaidSvg"></div>
 <figcaption>Förenklad principbild. Värme passerar mellan separata kretsar genom ånggeneratorn. Turbinens kylning och hjälpsystem är utelämnade.</figcaption>
 <details class="diagram-source"><summary>Visa Mermaid-diagrammets källkod</summary>
-<pre id="mermaid-source">flowchart LR
+<pre ref="mermaidSource">flowchart LR
   A["Reaktor"] --> B["Bly i primärkrets"]
   B --> C["Ånggenerator"]
   C --> D["Ångturbin"]
@@ -116,8 +79,8 @@ article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 cl
   D --> G["Kondensor"]
   G --> H["Matarvatten"]
   H --> C</pre>
-<button id="render-diagram" type="button">Visa Mermaid-diagram</button>
-<p id="diagram-status" role="status">Diagrammet hämtar Mermaid från en extern server när du väljer knappen. Principbilden ovan fungerar offline.</p>
+<Button type="button" label="Visa Mermaid-diagram" :disabled="diagramLoading || diagramRendered" @click="renderDiagram" />
+<p role="status">{{ diagramStatus }}</p>
 </details>
 </figure>
 <p>Den primära blykretsen kan arbeta nära atmosfärstryck vid ytan. Det minskar den lagrade tryckenergin jämfört med en högtrycksreaktor. Ångsidan arbetar däremot under tryck. Blyets stora massa och den hydrostatiska belastningen ställer egna krav på konstruktionen.</p>
@@ -194,12 +157,12 @@ article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 cl
 <div class="calculator">
 <h3 style="margin-top:0">Prova en årsberäkning</h3>
 <div class="controls">
-<div><label for="units">Antal reaktorer <output id="units-value">8</output></label><input id="units" type="range" min="1" max="12" value="8" step="1"></div>
-<div><label for="factor">Kapacitetsfaktor <output id="factor-value">90 %</output></label><input id="factor" type="range" min="40" max="100" value="90" step="1"></div>
+<div><label for="units">Antal reaktorer <output>{{ units }}</output></label><input id="units" v-model.number="units" type="range" min="1" max="12" step="1"></div>
+<div><label for="factor">Kapacitetsfaktor <output>{{ factor }} %</output></label><input id="factor" v-model.number="factor" type="range" min="40" max="100" step="1"></div>
 </div>
-<p class="result" id="calc-result" aria-live="polite">3,47 TWh per år</p>
-<div class="bar" aria-hidden="true"><i id="calc-bar" style="width:60%"></i></div>
-<p id="calc-detail">440 MW installerad effekt · 8 760 timmar per år</p>
+<p class="result" aria-live="polite">{{ annualEnergy }} TWh per år</p>
+<div class="bar" aria-hidden="true"><i :style="{ width: (units * factor / 12) + '%' }"></i></div>
+<p>{{ units * 55 }} MW installerad effekt · 8 760 timmar per år</p>
 <small>Beräkning med 55 MW per enhet och ett år på 365 dygn. Kapacitetsfaktorn är ett antagande.</small>
 </div>
 <div class="table-wrap"><table><caption>Räkneexempel vid 90 procents kapacitetsfaktor</caption><thead><tr><th>Enheter</th><th>Eleffekt</th><th>El per år</th></tr></thead><tbody>
@@ -338,46 +301,76 @@ article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 cl
 <footer class="foot">Blykalla – svensk fjärde generationens kärnkraft · Faktaläge 18 december 2026 · Illustrationerna är egna principbilder.</footer>
 </article>
 </div>
-<script>
-(function () {
-  const units = document.getElementById('units');
-  const factor = document.getElementById('factor');
-  const format = new Intl.NumberFormat('sv-SE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  function updateCalculation() {
-    const count = Number(units.value);
-    const percent = Number(factor.value);
-    const power = count * 55;
-    const energy = power * 8760 * percent / 100 / 1000000;
-    document.getElementById('units-value').textContent = count;
-    document.getElementById('factor-value').textContent = percent + ' %';
-    document.getElementById('calc-result').textContent = format.format(energy) + ' TWh per år';
-    document.getElementById('calc-detail').textContent = power + ' MW installerad effekt · 8 760 timmar per år';
-    document.getElementById('calc-bar').style.width = (count * percent / 12) + '%';
+  </div>
+</template>
+
+<script setup>
+definePageMeta({ path: '/blykalla.html' })
+
+const units = ref(8)
+const factor = ref(90)
+const annualEnergy = computed(() => new Intl.NumberFormat('sv-SE', {
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2
+}).format(units.value * 55 * 8760 * factor.value / 100 / 1000000))
+
+const mermaidSource = ref(null)
+const mermaidSvg = ref('')
+const diagramLoading = ref(false)
+const diagramRendered = ref(false)
+const diagramStatus = ref('Diagrammet hämtar Mermaid från en extern server när du väljer knappen. Principbilden ovan fungerar offline.')
+
+const renderDiagram = async () => {
+  diagramLoading.value = true
+  diagramStatus.value = 'Hämtar Mermaid …'
+  try {
+    const module = await import(/* @vite-ignore */ 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs')
+    const mermaid = module.default
+    mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: 'neutral' })
+    const result = await mermaid.render('sealer-flow', mermaidSource.value.textContent)
+    mermaidSvg.value = result.svg
+    diagramRendered.value = true
+    diagramStatus.value = 'Mermaid-diagrammet visas ovan.'
+  } catch {
+    diagramStatus.value = 'Mermaid kunde inte hämtas. Principbilden visas fortfarande ovan.'
+  } finally {
+    diagramLoading.value = false
   }
-  units.addEventListener('input', updateCalculation);
-  factor.addEventListener('input', updateCalculation);
-  updateCalculation();
-  const button = document.getElementById('render-diagram');
-  const status = document.getElementById('diagram-status');
-  button.addEventListener('click', async function () {
-    button.disabled = true;
-    status.textContent = 'Hämtar Mermaid …';
-    try {
-      const module = await import('https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs');
-      const mermaid = module.default;
-      mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: 'neutral' });
-      const result = await mermaid.render('sealer-flow', document.getElementById('mermaid-source').textContent);
-      const output = document.getElementById('mermaid-output');
-      output.innerHTML = result.svg;
-      document.getElementById('flow-fallback').hidden = true;
-      document.getElementById('flow-fallback').style.display = 'none';
-      status.textContent = 'Mermaid-diagrammet visas ovan.';
-    } catch (error) {
-      status.textContent = 'Mermaid kunde inte hämtas. Principbilden visas fortfarande ovan.';
-      button.disabled = false;
-    }
-  });
-}());
+}
+
+const siteUrl = 'https://magnusenglund.com'
+const pageUrl = siteUrl + '/blykalla.html'
+const shareImage = siteUrl + '/og/blykalla.png'
+
+useSeoMeta({
+  title: 'Blykalla – svensk fjärde generationens kärnkraft | Magnus Englund',
+  description: 'En fördjupning om Blykallas blykylda fjärde generationens kärnkraft, SEALER, industrisamarbeten och Sveriges elsystem.',
+  ogType: 'article',
+  ogLocale: 'sv_SE',
+  ogSiteName: 'Magnus Englund',
+  ogTitle: 'Blykalla – svensk fjärde generationens kärnkraft',
+  ogDescription: 'En fördjupning om Blykallas blykylda reaktor, säkerheten, industrin bakom tekniken och vad den kan betyda för Sveriges elsystem.',
+  ogUrl: pageUrl,
+  ogImage: shareImage,
+  ogImageAlt: 'Illustration av en liten kärnreaktor placerad delvis under mark',
+  ogImageWidth: 1731,
+  ogImageHeight: 909,
+  twitterCard: 'summary_large_image',
+  twitterTitle: 'Blykalla – svensk fjärde generationens kärnkraft',
+  twitterDescription: 'En fördjupning om Blykallas reaktorteknik och dess möjligheter för svensk energi och industri.',
+  twitterImage: shareImage
+})
+
+useHead({
+  link: [{ rel: 'canonical', href: pageUrl }]
+})
 </script>
-</body>
-</html>
+
+<style scoped>
+.blykalla-page{color-scheme:light;--ink:#172b38;--muted:#496171;--paper:#f7f6f1;--card:#fff;--line:#d5dedf;--blue:#125d70;--gold:#a75b19;--dark:#102a38;--soft:#e7f2f1;--shadow:0 12px 36px #19313e12}
+*{box-sizing:border-box}.blykalla-page{background:var(--paper);color:var(--ink);font:17px/1.72 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d27b22;outline-offset:3px}
+.hero{background:var(--dark);color:#f4f8f7;overflow:hidden}.hero-inner{max-width:1380px;margin:auto;padding:clamp(2rem,5vw,5rem) clamp(1.2rem,4vw,4rem);display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:2rem}.eyebrow{font-size:.77rem;letter-spacing:.15em;text-transform:uppercase;font-weight:750;color:#81d1cb}.hero h1{font:700 clamp(2.5rem,5.5vw,5.8rem)/1.04 Georgia,serif;letter-spacing:-.045em;margin:.55rem 0 1.2rem}.hero p{font-size:clamp(1.05rem,1.6vw,1.35rem);color:#d5e4e6;max-width:52ch}.hero .date{font-size:.83rem;color:#adc4cd}.hero svg{display:block;width:100%;height:auto}.shell{max-width:1320px;margin:auto;padding:2.5rem clamp(1rem,3vw,3rem) 5rem;display:grid;grid-template-columns:235px minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem)}aside{align-self:start;position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;font-size:.88rem}aside nav{border-top:3px solid var(--blue);padding:1rem .5rem}aside strong{display:block;margin-bottom:.65rem}aside ol{padding-left:1.35rem;margin:0}aside li{padding:.25rem 0}aside a{text-decoration:none}aside a:hover{text-decoration:underline}
+article{min-width:0}h2,h3{line-height:1.18;letter-spacing:-.025em}h2{font:700 clamp(1.8rem,3vw,2.8rem)/1.15 Georgia,serif;margin:0 0 1.05rem}h3{font-size:1.25rem;margin:1.6rem 0 .6rem}p{margin:.65rem 0 1rem}section{margin:0 0 3.8rem;scroll-margin-top:1rem}.lead{font-size:1.22rem;line-height:1.6}.kicker{color:var(--blue);font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.45rem}.panel,.note,figure,.calculator{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.panel,.note,.calculator{padding:1.2rem 1.4rem;margin:1.2rem 0}.note{border-left:5px solid var(--gold);box-shadow:none;background:#fff9ed}.note strong{color:#75400e}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.4rem 0}.metric{background:var(--soft);border:1px solid #c5dedd;border-radius:13px;padding:1rem}.metric b{display:block;font:700 clamp(1.6rem,3vw,2.6rem)/1.1 Georgia,serif;color:var(--blue)}.metric span{display:block;font-size:.84rem;margin-top:.4rem;color:var(--muted)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1.1rem 0;background:var(--card)}table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5}caption{text-align:left;font-weight:700;padding:.9rem 1rem;background:var(--soft)}th,td{text-align:left;vertical-align:top;padding:.75rem 1rem;border-bottom:1px solid var(--line)}th{background:#edf1f1;font-weight:700}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f8faf9}figure{padding:1rem;margin:1.4rem 0}figure svg{width:100%;height:auto;display:block}figcaption{font-size:.86rem;color:var(--muted);padding:.6rem .25rem .1rem}sup a{font-size:.75rem;text-decoration:none;font-weight:700}ul{padding-left:1.4rem}li{margin:.3rem 0}details{margin:.8rem 0}summary{cursor:pointer;color:var(--blue);font-weight:650}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2f2;padding:1rem;border-radius:8px;font-size:.8rem;line-height:1.5}.diagram{overflow:auto}.controls{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.controls label{display:block;font-weight:650}input[type=range]{width:100%;accent-color:var(--blue)}output{font-variant-numeric:tabular-nums}.result{font-size:1.65rem;font-weight:750;color:var(--blue)}.bar{height:13px;border-radius:8px;background:#dce7e7;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:8px;transition:width .15s}.sources{font-size:.91rem;overflow-wrap:anywhere}.sources li{padding:.2rem 0}.foot{border-top:1px solid var(--line);padding-top:1rem;color:var(--muted);font-size:.85rem}.mermaid-output:empty{display:none}:deep(.mermaid-output svg){max-width:100%;height:auto}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr}.hero svg{max-height:360px}.shell{display:block}aside{position:static;max-height:none;margin-bottom:2rem}aside ol{columns:2;column-gap:2rem}.metrics{grid-template-columns:repeat(3,1fr)}}@media(max-width:520px){.blykalla-page{font-size:16px}.metrics,.controls{grid-template-columns:1fr}.metric{padding:.7rem 1rem}aside ol{columns:1}th,td{padding:.6rem}.hero-inner{gap:.5rem}figure{padding:.5rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}@media print{.blykalla-page{background:white;color:black;font-size:11pt}.hero{background:white;color:black}.hero p,.hero .date,.eyebrow{color:black}.hero-inner{padding:0;display:block}.hero svg,aside,.controls,.diagram-source{display:none}.shell{display:block;padding:0}.panel,.note,figure,.calculator{box-shadow:none;break-inside:avoid}section{margin-bottom:1.5rem}a{color:black}.table-wrap{overflow:visible}}
+</style>
