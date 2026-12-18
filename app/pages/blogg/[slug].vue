@@ -7,13 +7,15 @@
     </header>
 
     <div class="blog-post-content">
-      <ContentRenderer :value="post" />
+      <ContentRenderer :value="post" :components="contentComponents" />
     </div>
   </article>
 </template>
 <script setup>
+import ProseA from '~/components/content/ProseA.vue'
 
 const route = useRoute()
+const contentComponents = { a: ProseA }
 const siteUrl = 'https://magnusenglund.com'
 const slug = String(route.params.slug)
 
